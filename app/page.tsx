@@ -1,5 +1,9 @@
+import { Button } from "@/components/base/buttons/button";
+
 export default function Home() {
-  return (
-    <>Hello FareFly</>
-  );
+    return (
+        <div className="p-4">
+            FareFly <Button>Hello</Button>
+        </div>
+    );
 }
