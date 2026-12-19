@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/logo.png" width="80" alt="AirTab Logo" />
+<img src="./public/logo.png" width="80" alt="AirTab Logo" />
 
 # FareFly
 
