@@ -8,7 +8,6 @@ import { useDateFormatter } from "react-aria";
 import type { DateRangePickerProps as AriaDateRangePickerProps, DateValue } from "react-aria-components";
 import { DateRangePicker as AriaDateRangePicker, Dialog as AriaDialog, Group as AriaGroup, Popover as AriaPopover, useLocale } from "react-aria-components";
 import { Button, type ButtonProps } from "@/components/base/buttons/button";
-import { InputDateBase } from "@/components/base/input/input-date";
 import { cx } from "@/utils/cx";
 import { RangeCalendar, RangePresetButton } from "./range-calendar";
 
@@ -95,9 +94,6 @@ export const DateRangePicker = ({ value: valueProp, defaultValue, onChange, onAp
                                 />
                                 <div className="flex justify-between gap-3 border-t border-secondary p-4">
                                     <div className="hidden items-center gap-2 md:flex">
-                                        <InputDateBase slot="start" size="sm" />
-                                        <div className="text-md text-quaternary">–</div>
-                                        <InputDateBase slot="end" size="sm" />
                                     </div>
                                     <div className="grid w-full grid-cols-2 gap-3 md:flex md:w-auto">
                                         <Button
