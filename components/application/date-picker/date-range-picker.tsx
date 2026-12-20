@@ -41,23 +41,9 @@ export const DateRangePicker = ({ value: valueProp, defaultValue, onChange, onAp
     const presets = useMemo(
         () => ({
             today: { label: "Today", value: { start: now, end: now } },
-            yesterday: { label: "Yesterday", value: { start: now.subtract({ days: 1 }), end: now.subtract({ days: 1 }) } },
             thisWeek: { label: "This week", value: { start: startOfWeek(now, locale), end: endOfWeek(now, locale) } },
-            lastWeek: {
-                label: "Last week",
-                value: {
-                    start: startOfWeek(now, locale).subtract({ weeks: 1 }),
-                    end: endOfWeek(now, locale).subtract({ weeks: 1 }),
-                },
-            },
-            thisMonth: { label: "This month", value: { start: startOfMonth(now), end: endOfMonth(now) } },
-            lastMonth: {
-                label: "Last month",
-                value: {
-                    start: startOfMonth(now).subtract({ months: 1 }),
-                    end: endOfMonth(now.subtract({ months: 1 })),
-                },
-            },
+            nextWeek: { label: "Next week", value: { start: startOfWeek(now.add({ weeks: 1 }), locale), end: endOfWeek(now.add({ weeks: 1 }), locale) } },
+            nextMonth: { label: "Next month", value: { start: startOfMonth(now.add({ months: 1 })), end: endOfMonth(now.add({ months: 1 })) } },
         }),
         [locale],
     );
@@ -106,10 +92,6 @@ export const DateRangePicker = ({ value: valueProp, defaultValue, onChange, onAp
                                     focusedValue={focusedValue}
                                     onFocusChange={setFocusedValue}
                                     highlightedDates={highlightedDates}
-                                    presets={{
-                                        lastWeek: presets.lastWeek,
-                                        lastMonth: presets.lastMonth,
-                                    }}
                                 />
                                 <div className="flex justify-between gap-3 border-t border-secondary p-4">
                                     <div className="hidden items-center gap-2 md:flex">

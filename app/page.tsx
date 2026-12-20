@@ -18,8 +18,8 @@ export default function Home() {
         start: DateValue;
         end: DateValue;
     } | null>({
-        start: now.subtract({ days: 7 }),
-        end: now,
+        start: now,
+        end: now.add({ days: 7 }),
     });
     return (
         <div className="flex flex-col items-center min-h-screen">
