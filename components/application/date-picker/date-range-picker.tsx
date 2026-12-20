@@ -51,7 +51,7 @@ export const DateRangePicker = ({ value: valueProp, defaultValue, onChange, onAp
         <AriaDateRangePicker aria-label="Date range picker" shouldCloseOnSelect={false} {...props} value={value} onChange={setValue}>
             <AriaGroup>
                 {({ isInvalid }) => (
-                    <Button size={size} color="secondary" iconLeading={CalendarIcon} className={cx(isInvalid && "ring-error_subtle outline-error")}>
+                    <Button size={size} color="secondary" iconLeading={CalendarIcon} className={cx(isInvalid ? "ring-error_subtle outline-error w-full" : "w-full")}>
                         {!value ? <span className="text-placeholder">Select dates</span> : `${formattedStartDate} – ${formattedEndDate}`}
                     </Button>
                 )}

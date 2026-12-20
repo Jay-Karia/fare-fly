@@ -65,12 +65,12 @@ export default function Home() {
             <p className="text-center text-gray-500 mt-2">
                 Compare flights and fares across a range of dates
             </p>
-            <div className="w-full flex justify-center">
+            <div className="w-full flex justify-center px-4">
                 <form
-                    className="mt-12 w-3/4 flex gap-4 items-center"
+                    className="mt-8 md:mt-12 w-full max-w-3xl xl:max-w-none xl:w-3/4 grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-4 xl:flex xl:items-center"
                     onSubmit={(e) => handleSubmit(e)}
                 >
-                    <div className="relative w-1/2">
+                    <div className="relative w-full xl:flex-1 min-w-0">
                         <Input
                             isRequired
                             size="lg"
@@ -86,7 +86,8 @@ export default function Home() {
                         />
                         <AirportSuggestions field={fromField} />
                     </div>
-                    <div className="relative w-1/2">
+
+                    <div className="relative w-full xl:flex-1 min-w-0">
                         <Input
                             isRequired
                             size="lg"
@@ -102,40 +103,45 @@ export default function Home() {
                         />
                         <AirportSuggestions field={toField} />
                     </div>
-                    <DateRangePicker
-                        size="lg"
-                        aria-label="Departure dates"
-                        shouldCloseOnSelect={false}
-                        value={value}
-                        onChange={setValue}
-                        minValue={now}
-                        maxValue={now.add({ months: 2 })}
-                        validate={(value) => {
-                            if (value?.start && value?.end) {
-                                const diff =
-                                    value.end
-                                        .toDate(getLocalTimeZone())
-                                        .getTime() -
-                                    value.start
-                                        .toDate(getLocalTimeZone())
-                                        .getTime();
-                                const diffInDays = diff / (1000 * 60 * 60 * 24);
-                                if (diffInDays > MAX_DAYS_RANGE) {
-                                    setIsDateRangeError(true);
-                                    return "Invalid date range";
-                                } else {
-                                    setIsDateRangeError(false);
-                                    return true;
+
+                    <div className="w-full xl:w-auto">
+                        <DateRangePicker
+                            size="lg"
+                            aria-label="Departure dates"
+                            shouldCloseOnSelect={false}
+                            value={value}
+                            onChange={setValue}
+                            minValue={now}
+                            maxValue={now.add({ months: 2 })}
+                            validate={(value) => {
+                                if (value?.start && value?.end) {
+                                    const diff =
+                                        value.end
+                                            .toDate(getLocalTimeZone())
+                                            .getTime() -
+                                        value.start
+                                            .toDate(getLocalTimeZone())
+                                            .getTime();
+                                    const diffInDays =
+                                        diff / (1000 * 60 * 60 * 24);
+                                    if (diffInDays > MAX_DAYS_RANGE) {
+                                        setIsDateRangeError(true);
+                                        return "Invalid date range";
+                                    } else {
+                                        setIsDateRangeError(false);
+                                        return true;
+                                    }
                                 }
-                            }
-                            return true;
-                        }}
-                        isInvalid={isDateRangeError}
-                        validationBehavior="native"
-                    />
+                                return true;
+                            }}
+                            isInvalid={isDateRangeError}
+                            validationBehavior="native"
+                        />
+                    </div>
+
                     <Button
                         size="lg"
-                        className="flex gap-2"
+                        className="flex gap-2 w-full xl:w-auto justify-center"
                         iconTrailing={IoSearch}
                         type="submit"
                     >
