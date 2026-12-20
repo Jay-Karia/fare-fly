@@ -2,11 +2,13 @@
   "name": "fare-fly",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "update-airports": "node scripts/update-airports.js"
   },
   "dependencies": {
     "@internationalized/date": "^3.12.4",
@@ -14,6 +16,7 @@
     "@tailwindcss/typography": "^0.5.20",
     "@untitledui/icons": "^0.0.23",
     "@wrksz/themes": "^2.1.2",
+    "csv-parse": "^7.0.3",
     "input-otp": "^1.5.0",
     "next": "16.5.3",
     "react": "19.3.1",
