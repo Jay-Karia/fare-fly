@@ -9,6 +9,7 @@ import { useState } from "react";
 import { today, getLocalTimeZone } from "@internationalized/date";
 import { Button } from "@/components/base/buttons/button";
 import { IoSearch } from "react-icons/io5";
+import Footer from "@/components/footer";
 
 const now = today(getLocalTimeZone());
 
@@ -32,6 +33,9 @@ export default function Home() {
             <h1 className="text-2xl font-bold text-center mt-4 text-gray-700">
                 FareFly
             </h1>
+            <p className="text-center text-gray-500 mt-2">
+                Compare flights and fares across a range of dates
+            </p>
             <div className="mt-12 w-3/4 flex gap-4 items-center">
                 <Input
                     isRequired
@@ -56,10 +60,17 @@ export default function Home() {
                     value={value}
                     onChange={setValue}
                 />
-                <Button size="lg" className="flex gap-2" iconTrailing={IoSearch}>
+                <Button
+                    size="lg"
+                    className="flex gap-2"
+                    iconTrailing={IoSearch}
+                >
                     Search
                 </Button>
             </div>
+            <footer className="mt-auto mb-4 text-gray-500 text-sm w-full">
+                <Footer />
+            </footer>
         </div>
     );
 }
