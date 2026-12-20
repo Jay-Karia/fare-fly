@@ -10,11 +10,16 @@ import { today, getLocalTimeZone } from "@internationalized/date";
 import { Button } from "@/components/base/buttons/button";
 import { IoSearch } from "react-icons/io5";
 import Footer from "@/components/footer";
+import { useAirportField } from "@/hooks/use-airport-field";
+import { AirportSuggestions } from "@/components/suggestions";
 
 const now = today(getLocalTimeZone());
 const MAX_DAYS_RANGE = 20;
 
 export default function Home() {
+    const fromField = useAirportField();
+    const toField = useAirportField();
+
     const [value, setValue] = useState<{
         start: DateValue;
         end: DateValue;
@@ -28,7 +33,18 @@ export default function Home() {
     function handleSubmit(event: React.SubmitEvent<HTMLFormElement>) {
         event.preventDefault();
         if (isDateRangeError) {
-            alert(`Please select a valid date range (maximum ${MAX_DAYS_RANGE} days).`);
+            alert(
+                `Please select a valid date range (maximum ${MAX_DAYS_RANGE} days).`,
+            );
+            return;
+        }
+        if (!fromField.selected || !toField.selected) {
+            alert("Please choose both destination and source airports.");
+            return;
+        }
+
+        if (fromField.selected.iata === toField.selected.iata) {
+            alert("Origin and destination must be different.");
             return;
         }
         alert("Form submitted successfully!");
@@ -54,22 +70,38 @@ export default function Home() {
                     className="mt-12 w-3/4 flex gap-4 items-center"
                     onSubmit={(e) => handleSubmit(e)}
                 >
-                    <Input
-                        isRequired
-                        size="lg"
-                        icon={FaRegCircle}
-                        className="w-1/2"
-                        placeholder="Where from?"
-                        tooltip="Enter the departure location for your flight."
-                    />
-                    <Input
-                        isRequired
-                        size="lg"
-                        icon={IoMdPin}
-                        className="w-1/2"
-                        placeholder="Where to?"
-                        tooltip="Enter the destination location for your flight."
-                    />
+                    <div className="relative w-1/2">
+                        <Input
+                            isRequired
+                            size="lg"
+                            icon={FaRegCircle}
+                            className="w-full"
+                            placeholder="Where from?"
+                            tooltip="Enter the departure location for your flight."
+                            value={fromField.text}
+                            onChange={fromField.onTextChange}
+                            onFocus={fromField.onFocus}
+                            onBlur={fromField.onBlur}
+                            onKeyDown={fromField.onKeyDown}
+                        />
+                        <AirportSuggestions field={fromField} />
+                    </div>
+                    <div className="relative w-1/2">
+                        <Input
+                            isRequired
+                            size="lg"
+                            icon={IoMdPin}
+                            className="w-full"
+                            placeholder="Where to?"
+                            tooltip="Enter the destination location for your flight."
+                            value={toField.text}
+                            onChange={toField.onTextChange}
+                            onFocus={toField.onFocus}
+                            onBlur={toField.onBlur}
+                            onKeyDown={toField.onKeyDown}
+                        />
+                        <AirportSuggestions field={toField} />
+                    </div>
                     <DateRangePicker
                         size="lg"
                         aria-label="Departure dates"
