@@ -1,0 +1,947 @@
+{
+  "search_metadata": {
+    "id": "6b27d215c1c5560115e66350",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/iVFFYCDLTcoDU3FLO8rY9xyB1rGty3qIPQwHPwslrZg/6b27d215c1c5560115e66350.json",
+    "markdown_endpoint": "https://serpapi.com/searches/iVFFYCDLTcoDU3FLO8rY9xyB1rGty3qIPQwHPwslrZg/6b27d215c1c5560115e66350.md",
+    "created_at": "2026-12-20 13:03:17 UTC",
+    "processed_at": "2026-12-20 13:03:17 UTC",
+    "google_flights_url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=INR&tfs=CBwQAhoeEgoyMDI2LTEyLTI5agcIARIDSFNScgcIARIDVFJaQAFIAXABmAEC&tfu=EgIIAQ",
+    "raw_html_file": "https://serpapi.com/searches/iVFFYCDLTcoDU3FLO8rY9xyB1rGty3qIPQwHPwslrZg/6b27d215c1c5560115e66350.html",
+    "prettify_html_file": "https://serpapi.com/searches/iVFFYCDLTcoDU3FLO8rY9xyB1rGty3qIPQwHPwslrZg/6b27d215c1c5560115e66350.prettify",
+    "total_time_taken": 4.9
+  },
+  "search_parameters": {
+    "engine": "google_flights",
+    "hl": "en",
+    "gl": "us",
+    "type": "2",
+    "departure_id": "HSR",
+    "arrival_id": "TRZ",
+    "outbound_date": "2026-12-29",
+    "currency": "INR"
+  },
+  "best_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Rajkot International Airport",
+            "id": "HSR",
+            "time": "2026-12-29 08:05"
+          },
+          "arrival_airport": {
+            "name": "Rajiv Gandhi International Airport",
+            "id": "HYD",
+            "time": "2026-12-29 09:50"
+          },
+          "duration": 105,
+          "airplane": "Airbus A321neo",
+          "airline": "IndiGo",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+          "travel_class": "Economy",
+          "flight_number": "6E 2433",
+          "legroom": "28 in",
+          "extensions": [
+            "Below average legroom (28 in)",
+            "Carbon emissions estimate: 81 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Rajiv Gandhi International Airport",
+            "id": "HYD",
+            "time": "2026-12-29 15:45"
+          },
+          "arrival_airport": {
+            "name": "Tiruchirappalli International Airport",
+            "id": "TRZ",
+            "time": "2026-12-29 17:15"
+          },
+          "duration": 90,
+          "airplane": "Airbus A320neo",
+          "airline": "IndiGo",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+          "travel_class": "Economy",
+          "flight_number": "6E 2073",
+          "legroom": "28 in",
+          "extensions": [
+            "Below average legroom (28 in)",
+            "Carbon emissions estimate: 70 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 355,
+          "name": "Rajiv Gandhi International Airport",
+          "id": "HYD"
+        }
+      ],
+      "total_duration": 550,
+      "carbon_emissions": {
+        "this_flight": 152000,
+        "typical_for_this_route": 190000,
+        "difference_percent": -20
+      },
+      "price": 12718,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/6E.png",
+      "booking_token": "WyJDalJJYlVaSlRURnFhVzVKUzI5QlNEVnZlRUZDUnkwdExTMHRMUzB0TFhscGNHd3hNVUZCUVVGQlIzTnVNR2hqUm0xNVIwOUJFZzAyUlRJME16TjhOa1V5TURjekdnb0lybU1RQUJvRFNVNVNPQnh3eFdzPSIsW1siSFNSIiwiMjAyNi0xMi0yOSIsIkhZRCIsbnVsbCwiNkUiLCIyNDMzIl0sWyJIWUQiLCIyMDI2LTEyLTI5IiwiVFJaIixudWxsLCI2RSIsIjIwNzMiXV1d"
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Rajkot International Airport",
+            "id": "HSR",
+            "time": "2026-12-29 08:30"
+          },
+          "arrival_airport": {
+            "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+            "id": "BOM",
+            "time": "2026-12-29 09:45"
+          },
+          "duration": 75,
+          "airplane": "Airbus A320neo",
+          "airline": "Air India",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "travel_class": "Premium Economy",
+          "flight_number": "AI 2786",
+          "legroom": "32 in",
+          "extensions": [
+            "Below average legroom (32 in)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 60 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+            "id": "BOM",
+            "time": "2026-12-29 15:00"
+          },
+          "arrival_airport": {
+            "name": "Kempegowda International Airport Bengaluru",
+            "id": "BLR",
+            "time": "2026-12-29 16:50"
+          },
+          "duration": 110,
+          "airplane": "Airbus A320neo",
+          "airline": "Air India",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "travel_class": "Premium Economy",
+          "flight_number": "AI 3346",
+          "legroom": "32 in",
+          "extensions": [
+            "Below average legroom (32 in)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 87 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Kempegowda International Airport Bengaluru",
+            "id": "BLR",
+            "time": "2026-12-29 22:05"
+          },
+          "arrival_airport": {
+            "name": "Tiruchirappalli International Airport",
+            "id": "TRZ",
+            "time": "2026-12-29 23:15"
+          },
+          "duration": 70,
+          "airplane": "Boeing 737",
+          "airline": "Air India Express",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+          "travel_class": "Economy",
+          "flight_number": "IX 5904",
+          "ticket_also_sold_by": [
+            "Air India"
+          ],
+          "legroom": "29 in",
+          "extensions": [
+            "Below average legroom (29 in)",
+            "Carbon emissions estimate: 58 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 315,
+          "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+          "id": "BOM"
+        },
+        {
+          "duration": 315,
+          "name": "Kempegowda International Airport Bengaluru",
+          "id": "BLR"
+        }
+      ],
+      "total_duration": 885,
+      "carbon_emissions": {
+        "this_flight": 206000,
+        "typical_for_this_route": 190000,
+        "difference_percent": 8
+      },
+      "price": 14589,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJYlVaSlRURnFhVzVKUzI5QlNEVnZlRUZDUnkwdExTMHRMUzB0TFhscGNHd3hNVUZCUVVGQlIzTnVNR2hqUm0xNVIwOUJFaFJCU1RJM09EWjhRVWt6TXpRMmZFbFlOVGt3TkJvS0NQMXhFQUFhQTBsT1VqZ2NjSzU3IixbWyJIU1IiLCIyMDI2LTEyLTI5IiwiQk9NIixudWxsLCJBSSIsIjI3ODYiXSxbIkJPTSIsIjIwMjYtMTItMjkiLCJCTFIiLG51bGwsIkFJIiwiMzM0NiJdLFsiQkxSIiwiMjAyNi0xMi0yOSIsIlRSWiIsbnVsbCwiSVgiLCI1OTA0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Rajkot International Airport",
+            "id": "HSR",
+            "time": "2026-12-29 08:30"
+          },
+          "arrival_airport": {
+            "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+            "id": "BOM",
+            "time": "2026-12-29 09:45"
+          },
+          "duration": 75,
+          "airplane": "Airbus A320neo",
+          "airline": "Air India",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "travel_class": "Premium Economy",
+          "flight_number": "AI 2786",
+          "legroom": "32 in",
+          "extensions": [
+            "Below average legroom (32 in)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 60 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+            "id": "BOM",
+            "time": "2026-12-29 15:35"
+          },
+          "arrival_airport": {
+            "name": "Kempegowda International Airport Bengaluru",
+            "id": "BLR",
+            "time": "2026-12-29 17:15"
+          },
+          "duration": 100,
+          "airplane": "Airbus A320neo",
+          "airline": "Air India",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "travel_class": "Premium Economy",
+          "flight_number": "AI 2853",
+          "legroom": "32 in",
+          "extensions": [
+            "Below average legroom (32 in)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 87 kg"
+          ],
+          "often_delayed_by_over_30_min": true
+        },
+        {
+          "departure_airport": {
+            "name": "Kempegowda International Airport Bengaluru",
+            "id": "BLR",
+            "time": "2026-12-29 22:05"
+          },
+          "arrival_airport": {
+            "name": "Tiruchirappalli International Airport",
+            "id": "TRZ",
+            "time": "2026-12-29 23:15"
+          },
+          "duration": 70,
+          "airplane": "Boeing 737",
+          "airline": "Air India Express",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+          "travel_class": "Economy",
+          "flight_number": "IX 5904",
+          "ticket_also_sold_by": [
+            "Air India"
+          ],
+          "legroom": "29 in",
+          "extensions": [
+            "Below average legroom (29 in)",
+            "Carbon emissions estimate: 58 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 350,
+          "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+          "id": "BOM"
+        },
+        {
+          "duration": 290,
+          "name": "Kempegowda International Airport Bengaluru",
+          "id": "BLR"
+        }
+      ],
+      "total_duration": 885,
+      "carbon_emissions": {
+        "this_flight": 206000,
+        "typical_for_this_route": 190000,
+        "difference_percent": 8
+      },
+      "price": 14589,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJYlVaSlRURnFhVzVKUzI5QlNEVnZlRUZDUnkwdExTMHRMUzB0TFhscGNHd3hNVUZCUVVGQlIzTnVNR2hqUm0xNVIwOUJFaFJCU1RJM09EWjhRVWt5T0RVemZFbFlOVGt3TkJvS0NQMXhFQUFhQTBsT1VqZ2NjSzU3IixbWyJIU1IiLCIyMDI2LTEyLTI5IiwiQk9NIixudWxsLCJBSSIsIjI3ODYiXSxbIkJPTSIsIjIwMjYtMTItMjkiLCJCTFIiLG51bGwsIkFJIiwiMjg1MyJdLFsiQkxSIiwiMjAyNi0xMi0yOSIsIlRSWiIsbnVsbCwiSVgiLCI1OTA0Il1dXQ=="
+    }
+  ],
+  "other_flights": [
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Rajkot International Airport",
+            "id": "HSR",
+            "time": "2026-12-29 08:30"
+          },
+          "arrival_airport": {
+            "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+            "id": "BOM",
+            "time": "2026-12-29 09:45"
+          },
+          "duration": 75,
+          "airplane": "Airbus A320neo",
+          "airline": "Air India",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "travel_class": "Premium Economy",
+          "flight_number": "AI 2786",
+          "legroom": "32 in",
+          "extensions": [
+            "Below average legroom (32 in)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 60 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+            "id": "BOM",
+            "time": "2026-12-29 17:30"
+          },
+          "arrival_airport": {
+            "name": "Kempegowda International Airport Bengaluru",
+            "id": "BLR",
+            "time": "2026-12-29 19:20"
+          },
+          "duration": 110,
+          "airplane": "Airbus A320neo",
+          "airline": "Air India",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "travel_class": "Premium Economy",
+          "flight_number": "AI 2849",
+          "legroom": "32 in",
+          "extensions": [
+            "Below average legroom (32 in)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 87 kg"
+          ],
+          "often_delayed_by_over_30_min": true
+        },
+        {
+          "departure_airport": {
+            "name": "Kempegowda International Airport Bengaluru",
+            "id": "BLR",
+            "time": "2026-12-29 22:05"
+          },
+          "arrival_airport": {
+            "name": "Tiruchirappalli International Airport",
+            "id": "TRZ",
+            "time": "2026-12-29 23:15"
+          },
+          "duration": 70,
+          "airplane": "Boeing 737",
+          "airline": "Air India Express",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+          "travel_class": "Economy",
+          "flight_number": "IX 5904",
+          "ticket_also_sold_by": [
+            "Air India"
+          ],
+          "legroom": "29 in",
+          "extensions": [
+            "Below average legroom (29 in)",
+            "Carbon emissions estimate: 58 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 465,
+          "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+          "id": "BOM"
+        },
+        {
+          "duration": 165,
+          "name": "Kempegowda International Airport Bengaluru",
+          "id": "BLR"
+        }
+      ],
+      "total_duration": 885,
+      "carbon_emissions": {
+        "this_flight": 206000,
+        "typical_for_this_route": 190000,
+        "difference_percent": 8
+      },
+      "price": 14589,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJYlVaSlRURnFhVzVKUzI5QlNEVnZlRUZDUnkwdExTMHRMUzB0TFhscGNHd3hNVUZCUVVGQlIzTnVNR2hqUm0xNVIwOUJFaFJCU1RJM09EWjhRVWt5T0RRNWZFbFlOVGt3TkJvS0NQMXhFQUFhQTBsT1VqZ2NjSzU3IixbWyJIU1IiLCIyMDI2LTEyLTI5IiwiQk9NIixudWxsLCJBSSIsIjI3ODYiXSxbIkJPTSIsIjIwMjYtMTItMjkiLCJCTFIiLG51bGwsIkFJIiwiMjg0OSJdLFsiQkxSIiwiMjAyNi0xMi0yOSIsIlRSWiIsbnVsbCwiSVgiLCI1OTA0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Rajkot International Airport",
+            "id": "HSR",
+            "time": "2026-12-29 08:30"
+          },
+          "arrival_airport": {
+            "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+            "id": "BOM",
+            "time": "2026-12-29 09:45"
+          },
+          "duration": 75,
+          "airplane": "Airbus A320neo",
+          "airline": "Air India",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "travel_class": "Premium Economy",
+          "flight_number": "AI 2786",
+          "legroom": "32 in",
+          "extensions": [
+            "Below average legroom (32 in)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 60 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+            "id": "BOM",
+            "time": "2026-12-29 19:15"
+          },
+          "arrival_airport": {
+            "name": "Kempegowda International Airport Bengaluru",
+            "id": "BLR",
+            "time": "2026-12-29 21:05"
+          },
+          "duration": 110,
+          "airplane": "Airbus A320neo",
+          "airline": "Air India",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "travel_class": "Premium Economy",
+          "flight_number": "AI 2641",
+          "legroom": "32 in",
+          "extensions": [
+            "Below average legroom (32 in)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 87 kg"
+          ],
+          "often_delayed_by_over_30_min": true
+        },
+        {
+          "departure_airport": {
+            "name": "Kempegowda International Airport Bengaluru",
+            "id": "BLR",
+            "time": "2026-12-29 22:05"
+          },
+          "arrival_airport": {
+            "name": "Tiruchirappalli International Airport",
+            "id": "TRZ",
+            "time": "2026-12-29 23:15"
+          },
+          "duration": 70,
+          "airplane": "Boeing 737",
+          "airline": "Air India Express",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+          "travel_class": "Economy",
+          "flight_number": "IX 5904",
+          "ticket_also_sold_by": [
+            "Air India"
+          ],
+          "legroom": "29 in",
+          "extensions": [
+            "Below average legroom (29 in)",
+            "Carbon emissions estimate: 58 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 570,
+          "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+          "id": "BOM"
+        },
+        {
+          "duration": 60,
+          "name": "Kempegowda International Airport Bengaluru",
+          "id": "BLR"
+        }
+      ],
+      "total_duration": 885,
+      "carbon_emissions": {
+        "this_flight": 206000,
+        "typical_for_this_route": 190000,
+        "difference_percent": 8
+      },
+      "price": 14589,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJYlVaSlRURnFhVzVKUzI5QlNEVnZlRUZDUnkwdExTMHRMUzB0TFhscGNHd3hNVUZCUVVGQlIzTnVNR2hqUm0xNVIwOUJFaFJCU1RJM09EWjhRVWt5TmpReGZFbFlOVGt3TkJvS0NQMXhFQUFhQTBsT1VqZ2NjSzU3IixbWyJIU1IiLCIyMDI2LTEyLTI5IiwiQk9NIixudWxsLCJBSSIsIjI3ODYiXSxbIkJPTSIsIjIwMjYtMTItMjkiLCJCTFIiLG51bGwsIkFJIiwiMjY0MSJdLFsiQkxSIiwiMjAyNi0xMi0yOSIsIlRSWiIsbnVsbCwiSVgiLCI1OTA0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Rajkot International Airport",
+            "id": "HSR",
+            "time": "2026-12-29 08:30"
+          },
+          "arrival_airport": {
+            "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+            "id": "BOM",
+            "time": "2026-12-29 09:45"
+          },
+          "duration": 75,
+          "airplane": "Airbus A320neo",
+          "airline": "Air India",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "travel_class": "Premium Economy",
+          "flight_number": "AI 2786",
+          "legroom": "32 in",
+          "extensions": [
+            "Below average legroom (32 in)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 60 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+            "id": "BOM",
+            "time": "2026-12-29 18:00"
+          },
+          "arrival_airport": {
+            "name": "Kempegowda International Airport Bengaluru",
+            "id": "BLR",
+            "time": "2026-12-29 19:50"
+          },
+          "duration": 110,
+          "airplane": "Airbus A320neo",
+          "airline": "Air India",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "travel_class": "Premium Economy",
+          "flight_number": "AI 2484",
+          "legroom": "32 in",
+          "extensions": [
+            "Below average legroom (32 in)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 87 kg"
+          ],
+          "often_delayed_by_over_30_min": true
+        },
+        {
+          "departure_airport": {
+            "name": "Kempegowda International Airport Bengaluru",
+            "id": "BLR",
+            "time": "2026-12-29 22:05"
+          },
+          "arrival_airport": {
+            "name": "Tiruchirappalli International Airport",
+            "id": "TRZ",
+            "time": "2026-12-29 23:15"
+          },
+          "duration": 70,
+          "airplane": "Boeing 737",
+          "airline": "Air India Express",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+          "travel_class": "Economy",
+          "flight_number": "IX 5904",
+          "ticket_also_sold_by": [
+            "Air India"
+          ],
+          "legroom": "29 in",
+          "extensions": [
+            "Below average legroom (29 in)",
+            "Carbon emissions estimate: 58 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 495,
+          "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+          "id": "BOM"
+        },
+        {
+          "duration": 135,
+          "name": "Kempegowda International Airport Bengaluru",
+          "id": "BLR"
+        }
+      ],
+      "total_duration": 885,
+      "carbon_emissions": {
+        "this_flight": 206000,
+        "typical_for_this_route": 190000,
+        "difference_percent": 8
+      },
+      "price": 14589,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJYlVaSlRURnFhVzVKUzI5QlNEVnZlRUZDUnkwdExTMHRMUzB0TFhscGNHd3hNVUZCUVVGQlIzTnVNR2hqUm0xNVIwOUJFaFJCU1RJM09EWjhRVWt5TkRnMGZFbFlOVGt3TkJvS0NQMXhFQUFhQTBsT1VqZ2NjSzU3IixbWyJIU1IiLCIyMDI2LTEyLTI5IiwiQk9NIixudWxsLCJBSSIsIjI3ODYiXSxbIkJPTSIsIjIwMjYtMTItMjkiLCJCTFIiLG51bGwsIkFJIiwiMjQ4NCJdLFsiQkxSIiwiMjAyNi0xMi0yOSIsIlRSWiIsbnVsbCwiSVgiLCI1OTA0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Rajkot International Airport",
+            "id": "HSR",
+            "time": "2026-12-29 08:30"
+          },
+          "arrival_airport": {
+            "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+            "id": "BOM",
+            "time": "2026-12-29 09:45"
+          },
+          "duration": 75,
+          "airplane": "Airbus A320neo",
+          "airline": "Air India",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "travel_class": "Premium Economy",
+          "flight_number": "AI 2786",
+          "legroom": "32 in",
+          "extensions": [
+            "Below average legroom (32 in)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 60 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+            "id": "BOM",
+            "time": "2026-12-29 12:00"
+          },
+          "arrival_airport": {
+            "name": "Kempegowda International Airport Bengaluru",
+            "id": "BLR",
+            "time": "2026-12-29 13:45"
+          },
+          "duration": 105,
+          "airplane": "Airbus A320neo",
+          "airline": "Air India",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "travel_class": "Premium Economy",
+          "flight_number": "AI 2632",
+          "legroom": "32 in",
+          "extensions": [
+            "Below average legroom (32 in)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 87 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Kempegowda International Airport Bengaluru",
+            "id": "BLR",
+            "time": "2026-12-29 22:05"
+          },
+          "arrival_airport": {
+            "name": "Tiruchirappalli International Airport",
+            "id": "TRZ",
+            "time": "2026-12-29 23:15"
+          },
+          "duration": 70,
+          "airplane": "Boeing 737",
+          "airline": "Air India Express",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+          "travel_class": "Economy",
+          "flight_number": "IX 5904",
+          "ticket_also_sold_by": [
+            "Air India"
+          ],
+          "legroom": "29 in",
+          "extensions": [
+            "Below average legroom (29 in)",
+            "Carbon emissions estimate: 58 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 135,
+          "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+          "id": "BOM"
+        },
+        {
+          "duration": 500,
+          "name": "Kempegowda International Airport Bengaluru",
+          "id": "BLR"
+        }
+      ],
+      "total_duration": 885,
+      "carbon_emissions": {
+        "this_flight": 206000,
+        "typical_for_this_route": 190000,
+        "difference_percent": 8
+      },
+      "price": 14589,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJYlVaSlRURnFhVzVKUzI5QlNEVnZlRUZDUnkwdExTMHRMUzB0TFhscGNHd3hNVUZCUVVGQlIzTnVNR2hqUm0xNVIwOUJFaFJCU1RJM09EWjhRVWt5TmpNeWZFbFlOVGt3TkJvS0NQMXhFQUFhQTBsT1VqZ2NjSzU3IixbWyJIU1IiLCIyMDI2LTEyLTI5IiwiQk9NIixudWxsLCJBSSIsIjI3ODYiXSxbIkJPTSIsIjIwMjYtMTItMjkiLCJCTFIiLG51bGwsIkFJIiwiMjYzMiJdLFsiQkxSIiwiMjAyNi0xMi0yOSIsIlRSWiIsbnVsbCwiSVgiLCI1OTA0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Rajkot International Airport",
+            "id": "HSR",
+            "time": "2026-12-29 08:30"
+          },
+          "arrival_airport": {
+            "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+            "id": "BOM",
+            "time": "2026-12-29 09:45"
+          },
+          "duration": 75,
+          "airplane": "Airbus A320neo",
+          "airline": "Air India",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "travel_class": "Premium Economy",
+          "flight_number": "AI 2786",
+          "legroom": "32 in",
+          "extensions": [
+            "Below average legroom (32 in)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 60 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+            "id": "BOM",
+            "time": "2026-12-29 14:00"
+          },
+          "arrival_airport": {
+            "name": "Kempegowda International Airport Bengaluru",
+            "id": "BLR",
+            "time": "2026-12-29 15:45"
+          },
+          "duration": 105,
+          "airplane": "Airbus A320neo",
+          "airline": "Air India",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "travel_class": "Premium Economy",
+          "flight_number": "AI 2621",
+          "legroom": "32 in",
+          "extensions": [
+            "Below average legroom (32 in)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 87 kg"
+          ],
+          "often_delayed_by_over_30_min": true
+        },
+        {
+          "departure_airport": {
+            "name": "Kempegowda International Airport Bengaluru",
+            "id": "BLR",
+            "time": "2026-12-29 22:05"
+          },
+          "arrival_airport": {
+            "name": "Tiruchirappalli International Airport",
+            "id": "TRZ",
+            "time": "2026-12-29 23:15"
+          },
+          "duration": 70,
+          "airplane": "Boeing 737",
+          "airline": "Air India Express",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+          "travel_class": "Economy",
+          "flight_number": "IX 5904",
+          "ticket_also_sold_by": [
+            "Air India"
+          ],
+          "legroom": "29 in",
+          "extensions": [
+            "Below average legroom (29 in)",
+            "Carbon emissions estimate: 58 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 255,
+          "name": "Chhatrapati Shivaji Maharaj International Airport Mumbai",
+          "id": "BOM"
+        },
+        {
+          "duration": 380,
+          "name": "Kempegowda International Airport Bengaluru",
+          "id": "BLR"
+        }
+      ],
+      "total_duration": 885,
+      "carbon_emissions": {
+        "this_flight": 206000,
+        "typical_for_this_route": 190000,
+        "difference_percent": 8
+      },
+      "price": 14589,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJYlVaSlRURnFhVzVKUzI5QlNEVnZlRUZDUnkwdExTMHRMUzB0TFhscGNHd3hNVUZCUVVGQlIzTnVNR2hqUm0xNVIwOUJFaFJCU1RJM09EWjhRVWt5TmpJeGZFbFlOVGt3TkJvS0NQMXhFQUFhQTBsT1VqZ2NjSzU3IixbWyJIU1IiLCIyMDI2LTEyLTI5IiwiQk9NIixudWxsLCJBSSIsIjI3ODYiXSxbIkJPTSIsIjIwMjYtMTItMjkiLCJCTFIiLG51bGwsIkFJIiwiMjYyMSJdLFsiQkxSIiwiMjAyNi0xMi0yOSIsIlRSWiIsbnVsbCwiSVgiLCI1OTA0Il1dXQ=="
+    },
+    {
+      "flights": [
+        {
+          "departure_airport": {
+            "name": "Rajkot International Airport",
+            "id": "HSR",
+            "time": "2026-12-29 11:00"
+          },
+          "arrival_airport": {
+            "name": "Indira Gandhi International Airport",
+            "id": "DEL",
+            "time": "2026-12-29 12:50"
+          },
+          "duration": 110,
+          "airplane": "Airbus A320neo",
+          "airline": "Air India",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "travel_class": "Economy",
+          "flight_number": "AI 1823",
+          "legroom": "28 in",
+          "extensions": [
+            "Below average legroom (28 in)",
+            "In-seat USB outlet",
+            "Stream media to your device",
+            "Carbon emissions estimate: 94 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Indira Gandhi International Airport",
+            "id": "DEL",
+            "time": "2026-12-29 16:00"
+          },
+          "arrival_airport": {
+            "name": "Kempegowda International Airport Bengaluru",
+            "id": "BLR",
+            "time": "2026-12-29 18:50"
+          },
+          "duration": 170,
+          "airplane": "Airbus A321",
+          "airline": "Air India",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/AI.png",
+          "travel_class": "Economy",
+          "flight_number": "AI 2817",
+          "legroom": "29 in",
+          "extensions": [
+            "Below average legroom (29 in)",
+            "Wi-Fi for a fee",
+            "In-seat power & USB outlets",
+            "On-demand video",
+            "Carbon emissions estimate: 199 kg"
+          ]
+        },
+        {
+          "departure_airport": {
+            "name": "Kempegowda International Airport Bengaluru",
+            "id": "BLR",
+            "time": "2026-12-29 22:05"
+          },
+          "arrival_airport": {
+            "name": "Tiruchirappalli International Airport",
+            "id": "TRZ",
+            "time": "2026-12-29 23:15"
+          },
+          "duration": 70,
+          "airplane": "Boeing 737",
+          "airline": "Air India Express",
+          "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/IX.png",
+          "travel_class": "Economy",
+          "flight_number": "IX 5904",
+          "ticket_also_sold_by": [
+            "Air India"
+          ],
+          "legroom": "29 in",
+          "extensions": [
+            "Below average legroom (29 in)",
+            "Carbon emissions estimate: 58 kg"
+          ]
+        }
+      ],
+      "layovers": [
+        {
+          "duration": 190,
+          "name": "Indira Gandhi International Airport",
+          "id": "DEL"
+        },
+        {
+          "duration": 195,
+          "name": "Kempegowda International Airport Bengaluru",
+          "id": "BLR"
+        }
+      ],
+      "total_duration": 735,
+      "carbon_emissions": {
+        "this_flight": 352000,
+        "typical_for_this_route": 190000,
+        "difference_percent": 85
+      },
+      "price": 28370,
+      "type": "One way",
+      "airline_logo": "https://www.gstatic.com/flights/airline_logos/70px/multi.png",
+      "booking_token": "WyJDalJJYlVaSlRURnFhVzVKUzI5QlNEVnZlRUZDUnkwdExTMHRMUzB0TFhscGNHd3hNVUZCUVVGQlIzTnVNR2hqUm0xNVIwOUJFaFJCU1RFNE1qTjhRVWt5T0RFM2ZFbFlOVGt3TkJvTENOTGRBUkFBR2dOSlRsSTRISER5N3dFPSIsW1siSFNSIiwiMjAyNi0xMi0yOSIsIkRFTCIsbnVsbCwiQUkiLCIxODIzIl0sWyJERUwiLCIyMDI2LTEyLTI5IiwiQkxSIixudWxsLCJBSSIsIjI4MTciXSxbIkJMUiIsIjIwMjYtMTItMjkiLCJUUloiLG51bGwsIklYIiwiNTkwNCJdXV0="
+    }
+  ],
+  "airports": [
+    {
+      "departure": [
+        {
+          "airport": {
+            "id": "HSR",
+            "name": "Rajkot International Airport"
+          },
+          "city": "Rajkot",
+          "country": "India",
+          "country_code": "IN",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3YWuePPT8nzuy0etMHK0nLD2oEtYVtCcHj_Hdabwtdg1eJRDgZeo6vRWahcoSzZPPCXzAI4J_a3PgJQ",
+          "thumbnail": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJA8c6pM7MPme3TdNu2VRruaRdVIFeHBpGewKTHXe1nOP6KdayLqvFTSRLVXOdvJCVoFhPeWOCmA8-rf52d37yfWnYg1SURCA3zOPAcm0"
+        }
+      ],
+      "arrival": [
+        {
+          "airport": {
+            "id": "TRZ",
+            "name": "Tiruchirappalli International Airport"
+          },
+          "city": "Tiruchirappalli",
+          "country": "India",
+          "country_code": "IN",
+          "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRYzG7b_7SpcTtu4nwC2RH_OKZJw4TraA3lfkFbkVTghjwx3xxaLtTf7hDJI1mfFhyxKyL-YnobdGRL3Q",
+          "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRf2uhopgWvuxaRu8iWcjKxPSm9x-LTUNd00T-lMd3zxMfUv3K0Z6eAK5LLriv2Axv3wPLA9_lgo-pSEXJp5IrIepYe0kKDov4zTiQApiI"
+        }
+      ]
+    }
+  ]
+}
