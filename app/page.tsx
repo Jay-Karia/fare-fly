@@ -114,7 +114,7 @@ export default function Home() {
                     disableRotation={false}
                     cameraDistance={20}
                     variation={0}
-                    opacity={0.3}
+                    opacity={0.5}
                     clickBurst={false}
                     intro
                     lightMode
