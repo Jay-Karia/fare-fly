@@ -1,4 +1,5 @@
 import { defineConfig } from "wxt";
+import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
     modules: ["@wxt-dev/module-react", "@wxt-dev/auto-icons"],
@@ -20,4 +21,10 @@ export default defineConfig({
             },
         },
     },
+    vite: () => ({
+        plugins: [tailwindcss()],
+        build: {
+            sourcemap: true,
+        },
+    }),
 });
