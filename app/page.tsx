@@ -89,7 +89,7 @@ export default function Home() {
                 Compare flights and fares across a range of dates
             </p>
             <div
-                style={{ width: "100%", height: "100%", position: "absolute" }}
+                style={{ width: "100%", height: "100%", position: "absolute", zIndex: "-1" }}
             >
                 <Particles
                     particleColors={["#ffffff", "#bcd4ff", "#ffffff"]}
@@ -204,7 +204,7 @@ export default function Home() {
                     </Button>
                 </form>
             </div>
-            <div className="mt-20 w-full  p-4 flex items-center justify-center">
+            <div className="mt-20 w-full border min-h-150 p-4 flex items-center justify-center mx-auto max-w-3xl xl:max-w-none xl:w-3/4 rounded-lg shadow-md">
                 {loading ? <></> : <></>}
             </div>
             <footer className="mt-auto mb-4 text-gray-500 text-sm w-full">
