@@ -1,91 +1,45 @@
 {
   "origin": "HSR",
   "destination": "TRZ",
-  "departure_date": "2027-01-19",
+  "departure_date": "2027-02-08",
   "itineraries": [
     {
       "price": {
-        "amount": 10225.0,
+        "amount": 14835.0,
         "currency": "INR",
         "status": "verified"
       },
       "outbound": {
-        "carrier": "IndiGo",
-        "duration_minutes": 550,
+        "carrier": "Air India",
+        "duration_minutes": 1540,
         "segments": [
           {
-            "marketing_carrier_code": "6E",
-            "flight_number": "2433",
-            "operating_carrier_name": "IndiGo",
+            "marketing_carrier_code": "AI",
+            "flight_number": "2490",
+            "operating_carrier_name": "Air India",
             "departure_airport": "HSR",
-            "departure_time_local": "2027-01-19T08:05:00",
+            "departure_time_local": "2027-02-08T21:35:00",
             "departure_timezone": "Asia/Kolkata",
-            "departure_time_utc": "2027-01-19T02:35:00Z",
-            "arrival_airport": "HYD",
-            "arrival_time_local": "2027-01-19T09:50:00",
+            "departure_time_utc": "2027-02-08T16:05:00Z",
+            "arrival_airport": "BOM",
+            "arrival_time_local": "2027-02-08T23:05:00",
             "arrival_timezone": "Asia/Kolkata",
-            "arrival_time_utc": "2027-01-19T04:20:00Z",
-            "duration_minutes": 105,
-            "aircraft": "Airbus A321neo"
-          },
-          {
-            "marketing_carrier_code": "6E",
-            "flight_number": "2073",
-            "operating_carrier_name": "IndiGo",
-            "departure_airport": "HYD",
-            "departure_time_local": "2027-01-19T15:45:00",
-            "departure_timezone": "Asia/Kolkata",
-            "departure_time_utc": "2027-01-19T10:15:00Z",
-            "arrival_airport": "TRZ",
-            "arrival_time_local": "2027-01-19T17:15:00",
-            "arrival_timezone": "Asia/Kolkata",
-            "arrival_time_utc": "2027-01-19T11:45:00Z",
+            "arrival_time_utc": "2027-02-08T17:35:00Z",
             "duration_minutes": 90,
             "aircraft": "Airbus A320neo"
-          }
-        ]
-      },
-      "cabin_class": "economy",
-      "has_mixed_carriers": false,
-      "ignav_id": "a392fc0b82d9dbe14e7f2c8ef1bcd9b9"
-    },
-    {
-      "price": {
-        "amount": 15917.0,
-        "currency": "INR",
-        "status": "verified"
-      },
-      "outbound": {
-        "carrier": "Air India",
-        "duration_minutes": 885,
-        "segments": [
-          {
-            "marketing_carrier_code": "AI",
-            "flight_number": "2786",
-            "operating_carrier_name": "Air India",
-            "departure_airport": "HSR",
-            "departure_time_local": "2027-01-19T08:30:00",
-            "departure_timezone": "Asia/Kolkata",
-            "departure_time_utc": "2027-01-19T03:00:00Z",
-            "arrival_airport": "BOM",
-            "arrival_time_local": "2027-01-19T09:45:00",
-            "arrival_timezone": "Asia/Kolkata",
-            "arrival_time_utc": "2027-01-19T04:15:00Z",
-            "duration_minutes": 75,
-            "aircraft": "Airbus A320neo"
           },
           {
             "marketing_carrier_code": "AI",
-            "flight_number": "2621",
+            "flight_number": "2812",
             "operating_carrier_name": "Air India",
             "departure_airport": "BOM",
-            "departure_time_local": "2027-01-19T14:00:00",
+            "departure_time_local": "2027-02-09T02:05:00",
             "departure_timezone": "Asia/Kolkata",
-            "departure_time_utc": "2027-01-19T08:30:00Z",
+            "departure_time_utc": "2027-02-08T20:35:00Z",
             "arrival_airport": "BLR",
-            "arrival_time_local": "2027-01-19T15:45:00",
+            "arrival_time_local": "2027-02-09T03:50:00",
             "arrival_timezone": "Asia/Kolkata",
-            "arrival_time_utc": "2027-01-19T10:15:00Z",
+            "arrival_time_utc": "2027-02-08T22:20:00Z",
             "duration_minutes": 105,
             "aircraft": "Airbus A320neo"
           },
@@ -94,13 +48,13 @@
             "flight_number": "5904",
             "operating_carrier_name": "Air India Express",
             "departure_airport": "BLR",
-            "departure_time_local": "2027-01-19T22:05:00",
+            "departure_time_local": "2027-02-09T22:05:00",
             "departure_timezone": "Asia/Kolkata",
-            "departure_time_utc": "2027-01-19T16:35:00Z",
+            "departure_time_utc": "2027-02-09T16:35:00Z",
             "arrival_airport": "TRZ",
-            "arrival_time_local": "2027-01-19T23:15:00",
+            "arrival_time_local": "2027-02-09T23:15:00",
             "arrival_timezone": "Asia/Kolkata",
-            "arrival_time_utc": "2027-01-19T17:45:00Z",
+            "arrival_time_utc": "2027-02-09T17:45:00Z",
             "duration_minutes": 70,
             "aircraft": "Boeing 737"
           }
@@ -108,252 +62,8 @@
       },
       "cabin_class": "economy",
       "has_mixed_carriers": true,
-      "ignav_id": "6a651ec1dfed8295aa8f8f0fe3d7ac4d"
-    },
-    {
-      "price": {
-        "amount": 21509.0,
-        "currency": "INR",
-        "status": "verified"
-      },
-      "outbound": {
-        "carrier": "Air India",
-        "duration_minutes": 735,
-        "segments": [
-          {
-            "marketing_carrier_code": "AI",
-            "flight_number": "1823",
-            "operating_carrier_name": "Air India",
-            "departure_airport": "HSR",
-            "departure_time_local": "2027-01-19T11:00:00",
-            "departure_timezone": "Asia/Kolkata",
-            "departure_time_utc": "2027-01-19T05:30:00Z",
-            "arrival_airport": "DEL",
-            "arrival_time_local": "2027-01-19T12:50:00",
-            "arrival_timezone": "Asia/Kolkata",
-            "arrival_time_utc": "2027-01-19T07:20:00Z",
-            "duration_minutes": 110,
-            "aircraft": "Airbus A320neo"
-          },
-          {
-            "marketing_carrier_code": "AI",
-            "flight_number": "2487",
-            "operating_carrier_name": "Air India",
-            "departure_airport": "DEL",
-            "departure_time_local": "2027-01-19T18:00:00",
-            "departure_timezone": "Asia/Kolkata",
-            "departure_time_utc": "2027-01-19T12:30:00Z",
-            "arrival_airport": "BLR",
-            "arrival_time_local": "2027-01-19T20:50:00",
-            "arrival_timezone": "Asia/Kolkata",
-            "arrival_time_utc": "2027-01-19T15:20:00Z",
-            "duration_minutes": 170,
-            "aircraft": "Airbus A320neo"
-          },
-          {
-            "marketing_carrier_code": "IX",
-            "flight_number": "5904",
-            "operating_carrier_name": "Air India Express",
-            "departure_airport": "BLR",
-            "departure_time_local": "2027-01-19T22:05:00",
-            "departure_timezone": "Asia/Kolkata",
-            "departure_time_utc": "2027-01-19T16:35:00Z",
-            "arrival_airport": "TRZ",
-            "arrival_time_local": "2027-01-19T23:15:00",
-            "arrival_timezone": "Asia/Kolkata",
-            "arrival_time_utc": "2027-01-19T17:45:00Z",
-            "duration_minutes": 70,
-            "aircraft": "Boeing 737"
-          }
-        ]
-      },
-      "cabin_class": "economy",
-      "has_mixed_carriers": true,
-      "ignav_id": "66f3f24d8c2abdf23f1d01b9587a14bf"
-    },
-    {
-      "price": {
-        "amount": 21509.0,
-        "currency": "INR",
-        "status": "verified"
-      },
-      "outbound": {
-        "carrier": "Air India",
-        "duration_minutes": 735,
-        "segments": [
-          {
-            "marketing_carrier_code": "AI",
-            "flight_number": "1823",
-            "operating_carrier_name": "Air India",
-            "departure_airport": "HSR",
-            "departure_time_local": "2027-01-19T11:00:00",
-            "departure_timezone": "Asia/Kolkata",
-            "departure_time_utc": "2027-01-19T05:30:00Z",
-            "arrival_airport": "DEL",
-            "arrival_time_local": "2027-01-19T12:50:00",
-            "arrival_timezone": "Asia/Kolkata",
-            "arrival_time_utc": "2027-01-19T07:20:00Z",
-            "duration_minutes": 110,
-            "aircraft": "Airbus A320neo"
-          },
-          {
-            "marketing_carrier_code": "AI",
-            "flight_number": "2817",
-            "operating_carrier_name": "Air India",
-            "departure_airport": "DEL",
-            "departure_time_local": "2027-01-19T16:00:00",
-            "departure_timezone": "Asia/Kolkata",
-            "departure_time_utc": "2027-01-19T10:30:00Z",
-            "arrival_airport": "BLR",
-            "arrival_time_local": "2027-01-19T18:45:00",
-            "arrival_timezone": "Asia/Kolkata",
-            "arrival_time_utc": "2027-01-19T13:15:00Z",
-            "duration_minutes": 165,
-            "aircraft": "Airbus A320neo"
-          },
-          {
-            "marketing_carrier_code": "IX",
-            "flight_number": "5904",
-            "operating_carrier_name": "Air India Express",
-            "departure_airport": "BLR",
-            "departure_time_local": "2027-01-19T22:05:00",
-            "departure_timezone": "Asia/Kolkata",
-            "departure_time_utc": "2027-01-19T16:35:00Z",
-            "arrival_airport": "TRZ",
-            "arrival_time_local": "2027-01-19T23:15:00",
-            "arrival_timezone": "Asia/Kolkata",
-            "arrival_time_utc": "2027-01-19T17:45:00Z",
-            "duration_minutes": 70,
-            "aircraft": "Boeing 737"
-          }
-        ]
-      },
-      "cabin_class": "economy",
-      "has_mixed_carriers": true,
-      "ignav_id": "52f9b9730b4c762ca2887624b35694c2"
-    },
-    {
-      "price": {
-        "amount": 21509.0,
-        "currency": "INR",
-        "status": "verified"
-      },
-      "outbound": {
-        "carrier": "Air India",
-        "duration_minutes": 735,
-        "segments": [
-          {
-            "marketing_carrier_code": "AI",
-            "flight_number": "1823",
-            "operating_carrier_name": "Air India",
-            "departure_airport": "HSR",
-            "departure_time_local": "2027-01-19T11:00:00",
-            "departure_timezone": "Asia/Kolkata",
-            "departure_time_utc": "2027-01-19T05:30:00Z",
-            "arrival_airport": "DEL",
-            "arrival_time_local": "2027-01-19T12:50:00",
-            "arrival_timezone": "Asia/Kolkata",
-            "arrival_time_utc": "2027-01-19T07:20:00Z",
-            "duration_minutes": 110,
-            "aircraft": "Airbus A320neo"
-          },
-          {
-            "marketing_carrier_code": "AI",
-            "flight_number": "2819",
-            "operating_carrier_name": "Air India",
-            "departure_airport": "DEL",
-            "departure_time_local": "2027-01-19T15:00:00",
-            "departure_timezone": "Asia/Kolkata",
-            "departure_time_utc": "2027-01-19T09:30:00Z",
-            "arrival_airport": "BLR",
-            "arrival_time_local": "2027-01-19T17:45:00",
-            "arrival_timezone": "Asia/Kolkata",
-            "arrival_time_utc": "2027-01-19T12:15:00Z",
-            "duration_minutes": 165,
-            "aircraft": "Airbus A320neo"
-          },
-          {
-            "marketing_carrier_code": "IX",
-            "flight_number": "5904",
-            "operating_carrier_name": "Air India Express",
-            "departure_airport": "BLR",
-            "departure_time_local": "2027-01-19T22:05:00",
-            "departure_timezone": "Asia/Kolkata",
-            "departure_time_utc": "2027-01-19T16:35:00Z",
-            "arrival_airport": "TRZ",
-            "arrival_time_local": "2027-01-19T23:15:00",
-            "arrival_timezone": "Asia/Kolkata",
-            "arrival_time_utc": "2027-01-19T17:45:00Z",
-            "duration_minutes": 70,
-            "aircraft": "Boeing 737"
-          }
-        ]
-      },
-      "cabin_class": "economy",
-      "has_mixed_carriers": true,
-      "ignav_id": "a970f0dcab750fef785c7ee531bf5592"
-    },
-    {
-      "price": {
-        "amount": 21509.0,
-        "currency": "INR",
-        "status": "verified"
-      },
-      "outbound": {
-        "carrier": "Air India",
-        "duration_minutes": 735,
-        "segments": [
-          {
-            "marketing_carrier_code": "AI",
-            "flight_number": "1823",
-            "operating_carrier_name": "Air India",
-            "departure_airport": "HSR",
-            "departure_time_local": "2027-01-19T11:00:00",
-            "departure_timezone": "Asia/Kolkata",
-            "departure_time_utc": "2027-01-19T05:30:00Z",
-            "arrival_airport": "DEL",
-            "arrival_time_local": "2027-01-19T12:50:00",
-            "arrival_timezone": "Asia/Kolkata",
-            "arrival_time_utc": "2027-01-19T07:20:00Z",
-            "duration_minutes": 110,
-            "aircraft": "Airbus A320neo"
-          },
-          {
-            "marketing_carrier_code": "AI",
-            "flight_number": "3321",
-            "operating_carrier_name": "Air India",
-            "departure_airport": "DEL",
-            "departure_time_local": "2027-01-19T16:45:00",
-            "departure_timezone": "Asia/Kolkata",
-            "departure_time_utc": "2027-01-19T11:15:00Z",
-            "arrival_airport": "BLR",
-            "arrival_time_local": "2027-01-19T19:35:00",
-            "arrival_timezone": "Asia/Kolkata",
-            "arrival_time_utc": "2027-01-19T14:05:00Z",
-            "duration_minutes": 170,
-            "aircraft": "Airbus A320neo"
-          },
-          {
-            "marketing_carrier_code": "IX",
-            "flight_number": "5904",
-            "operating_carrier_name": "Air India Express",
-            "departure_airport": "BLR",
-            "departure_time_local": "2027-01-19T22:05:00",
-            "departure_timezone": "Asia/Kolkata",
-            "departure_time_utc": "2027-01-19T16:35:00Z",
-            "arrival_airport": "TRZ",
-            "arrival_time_local": "2027-01-19T23:15:00",
-            "arrival_timezone": "Asia/Kolkata",
-            "arrival_time_utc": "2027-01-19T17:45:00Z",
-            "duration_minutes": 70,
-            "aircraft": "Boeing 737"
-          }
-        ]
-      },
-      "cabin_class": "economy",
-      "has_mixed_carriers": true,
-      "ignav_id": "2c2bc55a907647ea2e5c1d5da048866e"
+      "ignav_id": "d5cb527dfe28bb5f5114aa701d89b72f"
     }
   ],
-  "observed_at": "2026-12-20T13:43:27.923931Z"
+  "observed_at": "2026-12-21T04:46:05.855159Z"
 }

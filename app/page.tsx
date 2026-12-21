@@ -12,9 +12,10 @@ import { IoSearch } from "react-icons/io5";
 import Footer from "@/components/footer";
 import { useAirportField } from "@/hooks/use-airport-field";
 import { AirportSuggestions } from "@/components/suggestions";
+import {queryFlights} from "@/lib/query-airports";
 
 const now = today(getLocalTimeZone());
-const MAX_DAYS_RANGE = 20;
+const MAX_DAYS_RANGE = 31;
 
 export default function Home() {
     const fromField = useAirportField();
@@ -24,7 +25,7 @@ export default function Home() {
         start: DateValue;
         end: DateValue;
     } | null>({
-        start: now,
+        start: now.add({ days: 1 }),
         end: now.add({ days: 7 }),
     });
 
@@ -47,7 +48,16 @@ export default function Home() {
             alert("Origin and destination must be different.");
             return;
         }
-        alert("Form submitted successfully!");
+
+        console.log("Querying flights...");
+        queryFlights({
+            from: fromField.selected.iata,
+            to: toField.selected.iata,
+            departureDateRange: {
+                start: value?.start.toDate(getLocalTimeZone()).toISOString().split('T')[0] || '',
+                end: value?.end.toDate(getLocalTimeZone()).toISOString().split('T')[0] || '',
+            }
+        })
     }
 
     return (
@@ -111,8 +121,8 @@ export default function Home() {
                             shouldCloseOnSelect={false}
                             value={value}
                             onChange={setValue}
-                            minValue={now}
-                            maxValue={now.add({ months: 2 })}
+                            // minValue={now}
+                            // maxValue={now.add({ months: 2 })}
                             validate={(value) => {
                                 if (value?.start && value?.end) {
                                     const diff =
