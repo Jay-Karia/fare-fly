@@ -12,7 +12,8 @@ import { IoSearch } from "react-icons/io5";
 import Footer from "@/components/footer";
 import { useAirportField } from "@/hooks/use-airport-field";
 import { AirportSuggestions } from "@/components/suggestions";
-import {queryFlights} from "@/lib/query-airports";
+import { queryFlights } from "@/lib/query-airports";
+import Particles from "@/components/Particles";
 
 const now = today(getLocalTimeZone());
 const MAX_DAYS_RANGE = 31;
@@ -30,6 +31,7 @@ export default function Home() {
     });
 
     const [isDateRangeError, setIsDateRangeError] = useState(false);
+    const [loading, setLoading] = useState(true);
 
     function handleSubmit(event: React.SubmitEvent<HTMLFormElement>) {
         event.preventDefault();
@@ -49,15 +51,26 @@ export default function Home() {
             return;
         }
 
-        console.log("Querying flights...");
-        queryFlights({
+        setLoading(true);
+
+        const flights = queryFlights({
             from: fromField.selected.iata,
             to: toField.selected.iata,
             departureDateRange: {
-                start: value?.start.toDate(getLocalTimeZone()).toISOString().split('T')[0] || '',
-                end: value?.end.toDate(getLocalTimeZone()).toISOString().split('T')[0] || '',
-            }
-        })
+                start:
+                    value?.start
+                        .toDate(getLocalTimeZone())
+                        .toISOString()
+                        .split("T")[0] || "",
+                end:
+                    value?.end
+                        .toDate(getLocalTimeZone())
+                        .toISOString()
+                        .split("T")[0] || "",
+            },
+        });
+
+        console.log(flights);
     }
 
     return (
@@ -75,6 +88,38 @@ export default function Home() {
             <p className="text-center text-gray-500 mt-2">
                 Compare flights and fares across a range of dates
             </p>
+            <div
+                style={{ width: "100%", height: "100%", position: "absolute" }}
+            >
+                <Particles
+                    particleColors={["#ffffff", "#bcd4ff", "#ffffff"]}
+                    particleCount={1600}
+                    particleSpread={10}
+                    speed={0}
+                    particleBaseSize={45}
+                    glow={0.6}
+                    twinkle={0}
+                    moveParticlesOnHover
+                    hoverEffect="parallax"
+                    sizeRandomness={1}
+                    shape="circle"
+                    depthOfField={0}
+                    connections={false}
+                    connectionDistance={110}
+                    particleHoverFactor={0.35}
+                    hoverRadius={140}
+                    drift="forward"
+                    driftSpeed={0.4}
+                    alphaParticles={false}
+                    disableRotation={false}
+                    cameraDistance={20}
+                    variation={0}
+                    opacity={0.3}
+                    clickBurst={false}
+                    intro
+                    lightMode
+                />
+            </div>
             <div className="w-full flex justify-center px-4">
                 <form
                     className="mt-8 md:mt-12 w-full max-w-3xl xl:max-w-none xl:w-3/4 grid grid-cols-1 md:grid-cols-2 gap-3 md:gap-4 xl:flex xl:items-center"
@@ -158,6 +203,9 @@ export default function Home() {
                         Search
                     </Button>
                 </form>
+            </div>
+            <div className="mt-20 w-full  p-4 flex items-center justify-center">
+                {loading ? <></> : <></>}
             </div>
             <footer className="mt-auto mb-4 text-gray-500 text-sm w-full">
                 <Footer />
