@@ -89,7 +89,12 @@ export default function Home() {
                 Compare flights and fares across a range of dates
             </p>
             <div
-                style={{ width: "100%", height: "100%", position: "absolute", zIndex: "-1" }}
+            className="-z-10"
+                style={{
+                    width: "100%",
+                    height: "100%",
+                    position: "absolute",
+                }}
             >
                 <Particles
                     particleColors={["#ffffff", "#bcd4ff", "#ffffff"]}
@@ -204,8 +209,48 @@ export default function Home() {
                     </Button>
                 </form>
             </div>
-            <div className="mt-20 w-full border min-h-150 p-4 flex items-center justify-center mx-auto max-w-3xl xl:max-w-none xl:w-3/4 rounded-lg shadow-md">
-                {loading ? <></> : <></>}
+            <div className="mt-20 w-full border min-h-150 p-4 flex flex-col items-center justify-center mx-auto max-w-3xl xl:max-w-none xl:w-3/4 rounded-lg shadow-md z-2">
+                {loading ? (
+                    <div
+                        className="w-full flex flex-col items-center gap-8"
+                        role="status"
+                        aria-live="polite"
+                    >
+                        <div className="flex flex-col items-center gap-3">
+                            <div className="h-10 w-10 rounded-full border-4 border-gray-200 border-t-blue-500 animate-spin" />
+                            <p className="text-gray-700 font-medium">
+                                Searching
+                                {fromField.selected && toField.selected
+                                    ? ` from ${fromField.selected.iata} to ${toField.selected.iata}`
+                                    : ""}
+                                ...
+                            </p>
+                            <p className="text-sm text-gray-400">
+                                Checking every date in your range. This may take
+                                a few seconds.
+                            </p>
+                        </div>
+
+                        <div className="w-full max-w-2xl flex flex-col gap-3">
+                            {[0, 1, 2, 3].map((i) => (
+                                <div
+                                    key={i}
+                                    className="flex items-center gap-4 rounded-lg border border-gray-100 p-4 animate-pulse"
+                                    style={{ animationDelay: `${i * 150}ms` }}
+                                >
+                                    <div className="h-10 w-10 rounded-full bg-gray-200" />
+                                    <div className="flex-1 flex flex-col gap-2">
+                                        <div className="h-3 w-1/3 rounded bg-gray-200" />
+                                        <div className="h-3 w-2/3 rounded bg-gray-100" />
+                                    </div>
+                                    <div className="h-6 w-16 rounded bg-gray-200" />
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                ) : (
+                    <></>
+                )}
             </div>
             <footer className="mt-auto mb-4 text-gray-500 text-sm w-full">
                 <Footer />
