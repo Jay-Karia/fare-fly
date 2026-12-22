@@ -13,9 +13,14 @@
     "test": "tsx tests/extract.test.ts && tsx tests/planner.test.ts"
   },
   "dependencies": {
+    "@internationalized/date": "^3.12.4",
+    "@react-stately/utils": "^3.12.1",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
+    "@untitledui/icons": "^0.0.23",
+    "input-otp": "^1.5.0",
     "react": "^19.1.0",
+    "react-aria": "^3.54.0",
     "react-aria-components": "^1.23.0",
     "react-dom": "^19.1.0",
     "tailwind-merge": "^3.7.3",

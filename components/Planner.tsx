@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { validatePlan, type Plan } from "@/utils/planner";
 import { Button } from "./base/buttons/button";
+import { Input } from "@/components/base/input/input";
 
 interface Props {
     stored: Plan;
@@ -28,59 +29,37 @@ export function Planner({ stored, storedReady, maxTabs, busy, onRun }: Props) {
     return (
         <section className="planner" aria-label="Trip planner">
             <h2>Plan a trip</h2>
-            <div className="planner-grid">
+            <div className="planner-grid mb-8 mt-4">
                 <label>
                     From
-                    <input
+                    <Input
                         placeholder="MAA or Chennai"
                         value={plan.from}
-                        onChange={(e) => set("from", e.target.value)}
+                        onChange={(e: any) => set("from", e.target.value)}
                     />
                 </label>
                 <label>
                     To
-                    <input
+                    <Input
                         placeholder="BLR or Bengaluru"
                         value={plan.to}
-                        onChange={(e) => set("to", e.target.value)}
+                        onChange={(e: any) => set("to", e.target.value)}
                     />
                 </label>
                 <label>
                     First departure
-                    <input
+                    <Input
                         type="date"
                         value={plan.startDate}
-                        onChange={(e) => set("startDate", e.target.value)}
+                        onChange={(e: any) => set("startDate", e.target.value)}
                     />
                 </label>
                 <label>
                     Last departure
-                    <input
+                    <Input
                         type="date"
                         value={plan.endDate}
-                        onChange={(e) => set("endDate", e.target.value)}
-                    />
-                </label>
-                <label>
-                    Return after (days)
-                    <input
-                        inputMode="numeric"
-                        placeholder="one way"
-                        value={plan.stayDays}
-                        onChange={(e) =>
-                            set("stayDays", e.target.value.replace(/\D/g, ""))
-                        }
-                    />
-                </label>
-                <label>
-                    Currency
-                    <input
-                        placeholder="INR"
-                        maxLength={3}
-                        value={plan.currency}
-                        onChange={(e) =>
-                            set("currency", e.target.value.toUpperCase())
-                        }
+                        onChange={(e: any) => set("endDate", e.target.value)}
                     />
                 </label>
             </div>
