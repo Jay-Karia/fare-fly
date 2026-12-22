@@ -4,6 +4,7 @@ import { DEFAULT_PLAN, type Plan } from '@/utils/planner';
 import { DEFAULT_SETTINGS } from '@/utils/types';
 import { Planner } from './Planner';
 import { useStorageItem } from './useStorageItem';
+import {Button} from "@/components/base/buttons/button"
 
 /** Open (or reuse) the results tab in this window and tell it to run the saved trip. */
 async function openResultsAndRun() {
@@ -32,9 +33,9 @@ export function Popup() {
   return (
     <div className="popup-box">
       <Planner stored={stored} storedReady={ready} maxTabs={settings.maxPlannedTabs} busy={false} onRun={(p) => void run(p)} />
-      <button className="link" onClick={() => void browser.runtime.openOptionsPage().then(() => window.close())}>
+      <Button onClick={() => void browser.runtime.openOptionsPage().then(() => window.close())}>
         Settings
-      </button>
+      </Button>
     </div>
   );
 }
