@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { validatePlan, type Plan } from "@/utils/planner";
 import { Button } from "./base/buttons/button";
-import { Input } from "@/components/base/input/input";
 
 interface Props {
     stored: Plan;
@@ -29,37 +28,37 @@ export function Planner({ stored, storedReady, maxTabs, busy, onRun }: Props) {
     return (
         <section className="planner" aria-label="Trip planner">
             <h2>Plan a trip</h2>
-            <div className="planner-grid mb-8 mt-4">
+            <div className="planner-grid mb-8">
                 <label>
                     From
-                    <Input
+                    <input
                         placeholder="MAA or Chennai"
                         value={plan.from}
-                        onChange={(e: any) => set("from", e.target.value)}
+                        onChange={(e) => set("from", e.target.value)}
                     />
                 </label>
                 <label>
                     To
-                    <Input
+                    <input
                         placeholder="BLR or Bengaluru"
                         value={plan.to}
-                        onChange={(e: any) => set("to", e.target.value)}
+                        onChange={(e) => set("to", e.target.value)}
                     />
                 </label>
                 <label>
                     First departure
-                    <Input
+                    <input
                         type="date"
                         value={plan.startDate}
-                        onChange={(e: any) => set("startDate", e.target.value)}
+                        onChange={(e) => set("startDate", e.target.value)}
                     />
                 </label>
                 <label>
                     Last departure
-                    <Input
+                    <input
                         type="date"
                         value={plan.endDate}
-                        onChange={(e: any) => set("endDate", e.target.value)}
+                        onChange={(e) => set("endDate", e.target.value)}
                     />
                 </label>
             </div>
