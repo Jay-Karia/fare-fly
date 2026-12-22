@@ -1,4 +1,5 @@
 import { defineConfig } from 'wxt';
+import tailwindcss from '@tailwindcss/vite'
 
 const FLIGHTS_HOSTS = [
   'com', 'co.in', 'co.uk', 'ca', 'com.au', 'de', 'fr', 'es', 'it', 'co.jp', 'com.sg', 'ae',
@@ -16,5 +17,8 @@ export default defineConfig({
   autoIcons: {
     baseIconPath: './public/logo.png',
     developmentIndicator: false
-  }
+  },
+  vite: () => ({
+    plugins: [tailwindcss()],
+  })
 });

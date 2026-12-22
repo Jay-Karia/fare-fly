@@ -13,8 +13,10 @@
     "test": "tsx tests/extract.test.ts && tsx tests/planner.test.ts"
   },
   "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
     "react": "^19.1.0",
-    "react-dom": "^19.1.0"
+    "react-dom": "^19.1.0",
+    "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@types/chrome": "^0.0.326",
