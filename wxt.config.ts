@@ -12,7 +12,7 @@ export default defineConfig({
   vite: () => ({ plugins: [tailwindcss()] }),
   manifest: {
     name: 'Fare Scan',
-    description: 'Open a Google Flights tab for every departure date and compare the fares side by side.',
+    description: 'Compare flights and fares across a range of dates',
     permissions: ['tabs', 'scripting', 'storage'],
     host_permissions: FLIGHTS_HOSTS,
     action: { default_title: 'Fare Scan' },
