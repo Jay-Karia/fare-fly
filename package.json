@@ -1,6 +1,6 @@
 {
-  "name": "fare-scan",
-  "description": "Scan every Google Flights tab in the current window and compare fares",
+  "name": "fare-fly",
+  "description": "Compare flights and fares across a range of dates",
   "private": true,
   "version": "0.1.0",
   "type": "module",
