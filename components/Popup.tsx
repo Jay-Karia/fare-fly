@@ -1,10 +1,11 @@
+import { Settings01 } from '@untitledui/icons';
 import { browser } from 'wxt/browser';
-import { planItem, settingsItem } from '@/utils/storage';
 import { DEFAULT_PLAN, type Plan } from '@/utils/planner';
+import { planItem, settingsItem } from '@/utils/storage';
 import { DEFAULT_SETTINGS } from '@/utils/types';
 import { Planner } from './Planner';
+import { Button, Logo } from './ui';
 import { useStorageItem } from './useStorageItem';
-import {Button} from "@/components/base/buttons/button"
 
 /** Open (or reuse) the results tab in this window and tell it to run the saved trip. */
 async function openResultsAndRun() {
@@ -31,11 +32,32 @@ export function Popup() {
   };
 
   return (
-    <div className="popup-box">
-      <Planner stored={stored} storedReady={ready} maxTabs={settings.maxPlannedTabs} busy={false} onRun={(p) => void run(p)} />
-      <Button onClick={() => void browser.runtime.openOptionsPage().then(() => window.close())}>
-        Settings
-      </Button>
+    <div className="w-[400px] bg-white p-4">
+      <header className="flex items-center gap-3">
+        <Logo size="sm" />
+        <div className="min-w-0 flex-1">
+          <h1 className="text-md font-semibold text-gray-900">Fare Scan</h1>
+          <p className="text-sm text-gray-500">Compare fares across a range of dates</p>
+        </div>
+        <Button
+          variant="tertiary"
+          size="sm"
+          icon={Settings01}
+          aria-label="Settings"
+          onClick={() => void browser.runtime.openOptionsPage().then(() => window.close())}
+        />
+      </header>
+
+      <div className="mt-4">
+        <Planner
+          variant="popup"
+          stored={stored}
+          storedReady={ready}
+          maxTabs={settings.maxPlannedTabs}
+          busy={false}
+          onRun={(p) => void run(p)}
+        />
+      </div>
     </div>
   );
 }

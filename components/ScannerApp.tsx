@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { ChevronDown, Copy01, Download01, Settings01 } from '@untitledui/icons';
 import { browser } from 'wxt/browser';
 import { download, stamp, toCSV, toJSON } from '@/utils/export';
 import { buildUrl, DEFAULT_PLAN, validatePlan, type Plan } from '@/utils/planner';
@@ -10,6 +11,7 @@ import { DateSummary } from './DateSummary';
 import { Filters } from './Filters';
 import { Planner } from './Planner';
 import { ResultsTable } from './ResultsTable';
+import { Alert, Badge, Button, Logo } from './ui';
 import { useStorageItem } from './useStorageItem';
 
 export function ScannerApp() {
@@ -97,86 +99,138 @@ export function ScannerApp() {
   };
 
   return (
-    <div className="app page">
-      <header>
-        <h1>Fare Scan results</h1>
-        <button className="icon" onClick={() => void browser.runtime.openOptionsPage()} title="Settings">
-          ⚙
-        </button>
-      </header>
+    <div className="dots min-h-screen">
+      <div className="mx-auto max-w-6xl px-6 pt-10 pb-20">
+        <header className="relative flex flex-col items-center text-center">
+          <Logo />
+          <h1 className="mt-4 text-2xl font-semibold text-gray-700">Fare Scan</h1>
+          <p className="mt-1 text-sm text-gray-500">Compare flights and fares across a range of dates</p>
+          <Button
+            variant="tertiary"
+            icon={Settings01}
+            aria-label="Settings"
+            className="absolute top-0 right-0"
+            onClick={() => void browser.runtime.openOptionsPage()}
+          />
+        </header>
 
-      <Planner
-        stored={storedPlan}
-        storedReady={planReady}
-        maxTabs={settings.maxPlannedTabs}
-        busy={busy}
-        onRun={(p) => void runPlan(p)}
-      />
+        <Planner
+          stored={storedPlan}
+          storedReady={planReady}
+          maxTabs={settings.maxPlannedTabs}
+          busy={busy}
+          onRun={(p) => void runPlan(p)}
+        />
 
-      {error && <p className="banner error">{error}</p>}
-      {notice && <p className="banner ok">{notice}</p>}
-      {busy && <p className="banner warn">Opening and reading tabs. They may come to the front for a moment, please leave them be.</p>}
-
-      {!scan && !busy && (
-        <p className="empty">
-          No results yet. Enter your route and departure dates above and press <b>Open tabs &amp; scan</b>.
-        </p>
-      )}
-
-      {scan && (
-        <>
-          <p className="meta">
-            {scan.tabs.length} tab{scan.tabs.length === 1 ? '' : 's'} · {flights.length} flights · scanned{' '}
-            {new Date(scan.scannedAt).toLocaleTimeString()}
-          </p>
-
-          {currencies.size > 1 && (
-            <p className="banner warn">Tabs use different currencies ({[...currencies].join(', ')}). Prices are not converted.</p>
+        <div className="mt-8 flex flex-col gap-6">
+          {error && <Alert tone="error">{error}</Alert>}
+          {notice && <Alert tone="success">{notice}</Alert>}
+          {busy && (
+            <Alert tone="warning">
+              Opening and reading tabs. They may come to the front for a moment, please leave them be.
+            </Alert>
           )}
 
-          <details className="tabs">
-            <summary>Tab status</summary>
-            <ul>
-              {scan.tabs.map((t) => (
-                <li key={t.tabId}>
-                  <button className="link" onClick={() => void focusTab(t.tabId)}>
-                    {t.title}
-                  </button>
-                  <span className={`status ${t.status}`}>
-                    {t.status === 'ok' && `${t.count} flights${t.lists.length ? ` · ${t.lists.join(' + ')}` : ''}`}
-                    {t.status === 'empty' && 'no flights found'}
-                    {t.status === 'error' && (t.error ?? 'error')}
-                  </span>
-                </li>
-              ))}
-            </ul>
-            <button
-              className="link"
-              onClick={() => void copy(JSON.stringify(scan.tabs, null, 2), 'Diagnostics copied')}
-            >
-              Copy diagnostics
-            </button>
-          </details>
+          {!scan && !busy && (
+            <p className="py-16 text-center text-sm text-gray-500">
+              No results yet. Enter your route and departure dates above, then press <b className="text-gray-700">Search</b>.
+            </p>
+          )}
 
-          {flights.length > 0 && (
+          {scan && (
             <>
+              {currencies.size > 1 && (
+                <Alert tone="warning">
+                  Tabs use different currencies ({[...currencies].join(', ')}). Prices are not converted.
+                </Alert>
+              )}
+
               <DateSummary rows={summary} selected={filters.date} onSelect={(date) => setFilters({ ...filters, date })} />
-              <Filters value={filters} airlines={airlines} onChange={setFilters} />
-              <ResultsTable flights={visible} sort={sort} onSort={toggleSort} cheapest={cheapest} />
-              <footer>
-                <span className="muted">{visible.length} shown</span>
-                <div className="header-actions">
-                  <button onClick={() => download(`flights-${stamp()}.csv`, toCSV(visible), 'text/csv')}>CSV</button>
-                  <button onClick={() => download(`flights-${stamp()}.json`, toJSON(visible), 'application/json')}>
-                    JSON
-                  </button>
-                  <button onClick={() => void copy(toCSV(visible), 'Copied as CSV')}>Copy</button>
+
+              {flights.length > 0 && <Filters value={filters} airlines={airlines} onChange={setFilters} />}
+
+              <section className="overflow-hidden rounded-xl bg-white shadow-xs ring-1 ring-gray-200">
+                <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-4">
+                  <div className="flex items-center gap-2">
+                    <h2 className="text-md font-semibold text-gray-900">Flights</h2>
+                    <Badge tone="brand">
+                      {visible.length} of {flights.length}
+                    </Badge>
+                    <span className="text-sm text-gray-500">
+                      · {scan.tabs.length} tab{scan.tabs.length === 1 ? '' : 's'}, scanned{' '}
+                      {new Date(scan.scannedAt).toLocaleTimeString()}
+                    </span>
+                  </div>
+                  {flights.length > 0 && (
+                    <div className="flex items-center gap-2">
+                      <Button
+                        variant="secondary"
+                        size="sm"
+                        icon={Download01}
+                        onClick={() => download(`flights-${stamp()}.csv`, toCSV(visible), 'text/csv')}
+                      >
+                        CSV
+                      </Button>
+                      <Button
+                        variant="secondary"
+                        size="sm"
+                        icon={Download01}
+                        onClick={() => download(`flights-${stamp()}.json`, toJSON(visible), 'application/json')}
+                      >
+                        JSON
+                      </Button>
+                      <Button variant="secondary" size="sm" icon={Copy01} onClick={() => void copy(toCSV(visible), 'Copied as CSV')}>
+                        Copy
+                      </Button>
+                    </div>
+                  )}
                 </div>
-              </footer>
+                {flights.length > 0 ? (
+                  <ResultsTable flights={visible} sort={sort} onSort={toggleSort} cheapest={cheapest} />
+                ) : (
+                  <p className="border-t border-gray-200 px-4 py-10 text-center text-sm text-gray-500">
+                    No flights were found in these tabs. Open the tab status below to see why.
+                  </p>
+                )}
+              </section>
+
+              <details className="group rounded-xl bg-white shadow-xs ring-1 ring-gray-200">
+                <summary className="flex cursor-pointer list-none items-center justify-between px-4 py-3.5 text-sm font-semibold text-gray-700 [&::-webkit-details-marker]:hidden">
+                  Tab status
+                  <ChevronDown className="size-5 text-gray-500 transition group-open:rotate-180" />
+                </summary>
+                <ul className="divide-y divide-gray-200 border-t border-gray-200">
+                  {scan.tabs.map((t) => (
+                    <li key={t.tabId} className="flex items-center justify-between gap-4 px-4 py-3 text-sm">
+                      <button
+                        className="min-w-0 truncate text-left text-gray-700 hover:text-brand-700"
+                        onClick={() => void focusTab(t.tabId)}
+                      >
+                        {t.title}
+                      </button>
+                      {t.status === 'ok' && (
+                        <Badge tone="success">
+                          {t.count} flights{t.lists.length ? ` · ${t.lists.join(' + ')}` : ''}
+                        </Badge>
+                      )}
+                      {t.status === 'empty' && <Badge>No flights found</Badge>}
+                      {t.status === 'error' && <Badge tone="error">{t.error ?? 'Error'}</Badge>}
+                    </li>
+                  ))}
+                </ul>
+                <div className="border-t border-gray-200 px-4 py-3">
+                  <Button
+                    variant="link"
+                    onClick={() => void copy(JSON.stringify(scan.tabs, null, 2), 'Diagnostics copied')}
+                  >
+                    Copy diagnostics
+                  </Button>
+                </div>
+              </details>
             </>
           )}
-        </>
-      )}
+        </div>
+      </div>
     </div>
   );
 }
