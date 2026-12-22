@@ -13,12 +13,16 @@
     "test": "tsx tests/extract.test.ts && tsx tests/planner.test.ts"
   },
   "dependencies": {
+    "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "tailwindcss": "^4.3.5"
+    "tailwindcss": "^4.3.5",
+    "tailwindcss-animate": "^1.0.7",
+    "tailwindcss-react-aria-components": "^2.2.0"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/chrome": "^0.0.326",
     "@types/jsdom": "^21.1.7",
     "@types/react": "^19.1.0",
@@ -26,6 +30,7 @@
     "@wxt-dev/auto-icons": "^2.0.0",
     "@wxt-dev/module-react": "^1.1.3",
     "jsdom": "^26.1.0",
+    "postcss": "^8.5.35",
     "tsx": "^4.19.0",
     "typescript": "^5.8.0",
     "wxt": "^0.20.0"
