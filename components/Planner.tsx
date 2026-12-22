@@ -80,24 +80,6 @@ export function Planner({ stored, storedReady, maxTabs, busy, onRun, variant = '
       </div>
 
       <div className={cx('mt-3 flex flex-wrap items-center gap-x-5 gap-y-3', !compact && 'justify-center')}>
-        <TextField
-          compact
-          label="Return after (days)"
-          wrapperClassName="w-40"
-          inputMode="numeric"
-          placeholder="One way"
-          value={plan.stayDays}
-          onChange={(e) => set('stayDays', e.target.value.replace(/\D/g, ''))}
-        />
-        <TextField
-          compact
-          label="Currency"
-          wrapperClassName="w-24"
-          placeholder="INR"
-          maxLength={3}
-          value={plan.currency}
-          onChange={(e) => set('currency', e.target.value.toUpperCase())}
-        />
         <div className="self-end pb-2">
           <Checkbox
             label="Close tabs that scanned fine"
