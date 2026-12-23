@@ -36,8 +36,8 @@ export function Popup() {
       <header className="flex items-center gap-3">
         <Logo size="sm" />
         <div className="min-w-0 flex-1">
-          <h1 className="text-md font-semibold text-gray-900">Fare Scan</h1>
-          <p className="text-sm text-gray-500">Compare fares across a range of dates</p>
+          <h1 className="text-md font-semibold text-gray-900">FareFly</h1>
+          <p className="text-sm text-gray-500">Compare flights and fares across a range of dates</p>
         </div>
         <Button
           variant="tertiary"

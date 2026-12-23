@@ -45,3 +45,9 @@ export function download(filename: string, content: string, mime: string): void 
 }
 
 export const stamp = () => new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-');
+
+/** Two columns only: the departure date and the cheapest fare found for it. */
+export function toCheapestCSV(rows: Array<{ key: string; best: Flight }>): string {
+  const lines = rows.map(({ key, best }) => `${cell(best.dateISO ?? key)},${best.price ?? ''}`);
+  return ['date,cheapest_price', ...lines].join('\n');
+}

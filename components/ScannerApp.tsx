@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ChevronDown, Copy01, Download01, Settings01 } from '@untitledui/icons';
 import { browser } from 'wxt/browser';
-import { download, stamp, toCSV, toJSON } from '@/utils/export';
+import { download, stamp, toCheapestCSV, toCSV, toJSON } from '@/utils/export';
 import { buildUrl, DEFAULT_PLAN, validatePlan, type Plan } from '@/utils/planner';
 import { applyFilters, cheapestByDate, NO_FILTERS, sortFlights, type FilterState, type Sort, type SortKey } from '@/utils/query';
 import { focusTab, openTabs, scanFlightTabs } from '@/utils/scan';
@@ -103,7 +103,7 @@ export function ScannerApp() {
       <div className="mx-auto max-w-6xl px-6 pt-10 pb-20">
         <header className="relative flex flex-col items-center text-center">
           <Logo />
-          <h1 className="mt-4 text-2xl font-semibold text-gray-700">Fare Scan</h1>
+          <h1 className="mt-4 text-2xl font-semibold text-gray-700">FareFly</h1>
           <p className="mt-1 text-sm text-gray-500">Compare flights and fares across a range of dates</p>
           <Button
             variant="tertiary"
@@ -145,7 +145,12 @@ export function ScannerApp() {
                 </Alert>
               )}
 
-              <DateSummary rows={summary} selected={filters.date} onSelect={(date) => setFilters({ ...filters, date })} />
+              <DateSummary
+                rows={summary}
+                selected={filters.date}
+                onSelect={(date) => setFilters({ ...filters, date })}
+                onDownload={() => download(`farefly-cheapest-by-date-${stamp()}.csv`, toCheapestCSV(summary), 'text/csv')}
+              />
 
               {flights.length > 0 && <Filters value={filters} airlines={airlines} onChange={setFilters} />}
 
@@ -167,15 +172,15 @@ export function ScannerApp() {
                         variant="secondary"
                         size="sm"
                         icon={Download01}
-                        onClick={() => download(`flights-${stamp()}.csv`, toCSV(visible), 'text/csv')}
+                        onClick={() => download(`farefly-flights-${stamp()}.csv`, toCSV(visible), 'text/csv')}
                       >
-                        CSV
+                        All flights CSV
                       </Button>
                       <Button
                         variant="secondary"
                         size="sm"
                         icon={Download01}
-                        onClick={() => download(`flights-${stamp()}.json`, toJSON(visible), 'application/json')}
+                        onClick={() => download(`farefly-flights-${stamp()}.json`, toJSON(visible), 'application/json')}
                       >
                         JSON
                       </Button>

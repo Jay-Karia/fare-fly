@@ -1,5 +1,6 @@
 import type { ButtonHTMLAttributes, ComponentType, InputHTMLAttributes, ReactNode, SelectHTMLAttributes } from 'react';
-import { AlertCircle, AlertTriangle, CheckCircle, ChevronDown, Plane } from '@untitledui/icons';
+import { AlertCircle, AlertTriangle, CheckCircle, ChevronDown } from '@untitledui/icons';
+import logo from '@/assets/logo.png';
 
 export const cx = (...parts: Array<string | false | null | undefined>) => parts.filter(Boolean).join(' ');
 
@@ -152,14 +153,5 @@ export function Alert({ tone, children }: { tone: keyof typeof ALERT; children: 
 /* ------------------------------------------------------------------ Logo */
 
 export function Logo({ size = 'lg' }: { size?: 'sm' | 'lg' }) {
-  return (
-    <div
-      className={cx(
-        'grid shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600 ring-1 ring-brand-100',
-        size === 'lg' ? 'size-12' : 'size-9',
-      )}
-    >
-      <Plane className={size === 'lg' ? 'size-6' : 'size-5'} />
-    </div>
-  );
+  return <img src={logo} alt="FareFly" className={cx('shrink-0 object-contain', size === 'lg' ? 'size-16' : 'size-10')} />;
 }

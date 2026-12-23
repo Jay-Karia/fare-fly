@@ -1,20 +1,27 @@
 import { fmtDate, fmtPrice } from '@/utils/format';
 import type { Flight } from '@/utils/types';
-import { Badge, cx } from './ui';
+import { Download01 } from '@untitledui/icons';
+import { Badge, Button, cx } from './ui';
 
 interface Props {
   rows: Array<{ key: string; best: Flight; count: number }>;
   selected: string;
   onSelect: (key: string) => void;
+  onDownload: () => void;
 }
 
-export function DateSummary({ rows, selected, onSelect }: Props) {
+export function DateSummary({ rows, selected, onSelect, onDownload }: Props) {
   if (rows.length === 0) return null;
   const lowest = Math.min(...rows.map((r) => r.best.price ?? Infinity));
 
   return (
     <section aria-label="Cheapest fare per date">
-      <h2 className="mb-3 text-sm font-semibold text-gray-700">Cheapest per date</h2>
+      <div className="mb-3 flex items-center justify-between gap-3">
+        <h2 className="text-sm font-semibold text-gray-700">Cheapest per date</h2>
+        <Button variant="secondary" size="sm" icon={Download01} onClick={onDownload}>
+          Download CSV
+        </Button>
+      </div>
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
         {rows.map(({ key, best, count }) => {
           const on = selected === key;

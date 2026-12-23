@@ -79,14 +79,12 @@ export function Planner({ stored, storedReady, maxTabs, busy, onRun, variant = '
         </Button>
       </div>
 
-      <div className={cx('mt-3 flex flex-wrap items-center gap-x-5 gap-y-3', !compact && 'justify-center')}>
-        <div className="self-end pb-2">
-          <Checkbox
-            label="Close tabs that scanned fine"
-            checked={plan.closeAfter}
-            onChange={(e) => set('closeAfter', e.target.checked)}
-          />
-        </div>
+      <div className={cx('mt-4', !compact && 'flex justify-center')}>
+        <Checkbox
+          label="Close the tabs that scanned fine when done"
+          checked={plan.closeAfter}
+          onChange={(e) => set('closeAfter', e.target.checked)}
+        />
       </div>
 
       <p className={cx('mt-3 text-sm', errors.length && touched ? 'text-error-700' : 'text-gray-500', !compact && 'text-center')}>

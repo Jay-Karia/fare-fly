@@ -8,10 +8,6 @@ export interface Plan {
   startDate: string;
   /** Last departure date, YYYY-MM-DD */
   endDate: string;
-  /** Empty = one way. A number = return that many days after each departure. */
-  stayDays: string;
-  /** Optional 3-letter currency, e.g. "INR". Stops currencies mixing across tabs. */
-  currency: string;
   /** Close the tabs that scanned fine once results are saved */
   closeAfter: boolean;
 }
@@ -21,8 +17,6 @@ export const DEFAULT_PLAN: Plan = {
   to: '',
   startDate: '',
   endDate: '',
-  stayDays: '',
-  currency: '',
   closeAfter: false,
 };
 
@@ -35,21 +29,12 @@ export function isIsoDate(s: string): boolean {
   return /^\d{4}-\d{2}-\d{2}$/.test(s) && !Number.isNaN(toTime(s)) && toIso(toTime(s)) === s;
 }
 
-export function addDays(iso: string, n: number): string {
-  return toIso(toTime(iso) + n * DAY);
-}
-
 /** Every date from start to end, inclusive. Empty if either end is invalid or reversed. */
 export function datesInRange(start: string, end: string): string[] {
   if (!isIsoDate(start) || !isIsoDate(end) || toTime(end) < toTime(start)) return [];
   const out: string[] = [];
   for (let t = toTime(start); t <= toTime(end); t += DAY) out.push(toIso(t));
   return out;
-}
-
-export function stayOf(plan: Plan): number | null {
-  const n = parseInt(plan.stayDays, 10);
-  return Number.isFinite(n) && n > 0 ? n : null;
 }
 
 export function validatePlan(plan: Plan, maxTabs: number): { errors: string[]; dates: string[] } {
@@ -63,12 +48,6 @@ export function validatePlan(plan: Plan, maxTabs: number): { errors: string[]; d
     errors.push('Pick a first and last departure date.');
   } else if (toTime(plan.endDate) < toTime(plan.startDate)) {
     errors.push('The last date is before the first date.');
-  }
-  if (plan.stayDays.trim() !== '' && (stayOf(plan) == null || stayOf(plan)! > 90)) {
-    errors.push('Return-after must be a number of days between 1 and 90, or empty for one way.');
-  }
-  if (plan.currency.trim() !== '' && !/^[A-Za-z]{3}$/.test(plan.currency.trim())) {
-    errors.push('Currency must be a 3-letter code such as INR.');
   }
 
   let dates: string[] = [];
@@ -88,14 +67,6 @@ export function validatePlan(plan: Plan, maxTabs: number): { errors: string[]; d
  * Google may redirect to its own long URL after loading; that is fine.
  */
 export function buildUrl(plan: Plan, date: string): string {
-  const from = plan.from.trim();
-  const to = plan.to.trim();
-  const stay = stayOf(plan);
-  const q =
-    stay != null
-      ? `Round trip flights from ${from} to ${to} on ${date} returning ${addDays(date, stay)}`
-      : `One way flights from ${from} to ${to} on ${date}`;
-  const params = new URLSearchParams({ q, hl: 'en' });
-  if (plan.currency.trim()) params.set('curr', plan.currency.trim().toUpperCase());
-  return `https://www.google.com/travel/flights?${params.toString()}`;
+  const q = `One way flights from ${plan.from.trim()} to ${plan.to.trim()} on ${date}`;
+  return `https://www.google.com/travel/flights?${new URLSearchParams({ q, hl: 'en' }).toString()}`;
 }

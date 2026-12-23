@@ -11,10 +11,10 @@ export default defineConfig({
   modules: ['@wxt-dev/module-react'],
   vite: () => ({ plugins: [tailwindcss()] }),
   manifest: {
-    name: 'Fare Scan',
+    name: 'FareFly',
     description: 'Compare flights and fares across a range of dates',
     permissions: ['tabs', 'scripting', 'storage'],
     host_permissions: FLIGHTS_HOSTS,
-    action: { default_title: 'Fare Scan' },
+    action: { default_title: 'FareFly' },
   },
 });
